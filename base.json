@@ -1,0 +1,42 @@
+[
+  {
+    "id": "mk5b1wv0eopjne",
+    "title": "Logs",
+    "type": "logs",
+    "gridLayout": {
+      "x": 0,
+      "y": 0,
+      "w": 19,
+      "h": 8
+    },
+    "data": {}
+  },
+  {
+    "id": "mk5b22boejny70",
+    "title": "State",
+    "type": "state",
+    "gridLayout": {
+      "x": 0,
+      "y": 8,
+      "w": 3,
+      "h": 3
+    },
+    "data": {
+      "event": "Order created"
+    }
+  },
+  {
+    "id": "mk5b2eau0ni1kr",
+    "title": "Event",
+    "type": "event",
+    "gridLayout": {
+      "x": 0,
+      "y": 0,
+      "w": 2,
+      "h": 3
+    },
+    "data": {
+      "event": "Server started"
+    }
+  }
+]
